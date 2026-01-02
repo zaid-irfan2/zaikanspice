@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appetizers -   Zaika & Spice </title>
+    
+
+    <link href="https://cdn.replit.com/agent/bootstrap-agent-dark-theme.min.css" rel="stylesheet">
+    
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+ 
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+    <div class="container">
+       
+        <a class="navbar-brand fw-bold" href="index.html">
+            <i class="fas fa-utensils me-2"></i>  Zaika & Spice 
+        </a>
+        
+     
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+             
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Menu
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="menu.html">All Menus</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="appetizers.html">Appetizers</a></li>
+                        <li><a class="dropdown-item" href="main-courses.html">Main Courses</a></li>
+                        <li><a class="dropdown-item" href="desserts.html">Desserts</a></li>
+                        <li><a class="dropdown-item" href="beverages.html">Beverages</a></li>
+                    </ul>
+                </li>
+
+      
+                <li class="nav-item">
+                    <a class="nav-link active" href="about.html">About</a>
+                </li>
+
+               
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item position-relative">
+                    <a class="nav-link" href="#" id="cartBtn">
+                        🛒 Cart
+                        <span id="cartCount" class="badge bg-danger rounded-pill">0</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<div id="cartSidebar">
+    <h3 class="cart-header">🛒 Your Cart</h3>
+    <div id="cartItems"></div>
+    <div class="cart-total-box">
+        Total: <span id="cartTotal">0</span> RS
+    </div>
+    <button class="checkout-btn" onclick="goToCheckout()">Checkout</button>
+    <button class="close-cart-btn" onclick="closeCart()"><i class="fas fa-times"></i></button>
+</div>
+
+
+    <main>
+      
+        <section class="page-hero py-5 mt-5" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1541014741259-de529411b96a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') center/cover;">
+            <div class="container text-center">
+                <h1 class="display-3 fw-bold text-white mb-3 animate-fade-in">Appetizers</h1>
+                <p class="lead text-white animate-fade-in">Start your culinary journey with our exquisite small plates</p>
+            </div>
+        </section>
+
+        
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Appetizer Item 1 -->
+                    <div class="col-lg-6 animate-on-scroll">
+    <div class="card menu-item-card">
+        <div class="row g-0">
+            <div class="col-md-4">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv3E10ZdsTBuDyP3_alujoG03rXdQ7L_LonA&s" class="img-fluid rounded-start h-100 object-cover" alt="Bruschetta">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+
+                    <div class="d-flex justify-content-between align-items-start">
+                        <h5 class="card-title text-warning">Crispy Tarka Fries</h5>
+                        <span class="price-tag">250 RS</span>
+                    </div>
+
+                    
+                    <p class="card-text">
+                        Golden, perfectly seasoned fries served with our signature spicy mayo dip.
+                        Simple, crunchy, and addictive.
+                    </p>
+
+                  
+                    <button class="btn btn-warning mt-2 add-to-cart-btn">
+                        Add to Cart
+                    </button>
+
+                    <div class="dish-tags mt-2">
+                        <span class="badge bg-success">Spicy</span>
+                        <span class="badge bg-info">Non Spicy</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+                    <!-- Appetizer Item 2 -->
+                    <div class="col-lg-6 animate-on-scroll">
+                        <div class="card menu-item-card">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKCR4RtTnXCRbDS2brYvAnJ4qORq043GgBCg&s" class="img-fluid rounded-start h-100 object-cover" alt="Calamari">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between align-items-start">
+                                            <h5 class="card-title text-warning">Smoky Chicken Tikka Bites</h5>
+                                            <span class="price-tag">450 RS</span>
+                                        </div>
+                                        <p class="card-text">ender bite-sized chicken pieces marinated in tandoori spices and grilled to smoky perfection. A flavorful start to your meal.</p>
+                                        <button class="btn btn-warning mt-2 add-to-cart-btn">
+    Add to Cart
+</button>
+
+                                        <div class="dish-tags">
+                                            <span class="badge bg-primary">spicy</span>
+                                            <span class="badge bg-warning text-dark">Popular</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Appetizer Item 3 -->
+                    <div class="col-lg-6 animate-on-scroll">
+                        <div class="card menu-item-card">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZyB7NYd2o5yTbeNQu5976TDEJBCF9oL4abQ&s" class="img-fluid rounded-start h-100 object-cover" alt="Cheese Board">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between align-items-start">
+                                            <h5 class="card-title text-warning">Masala Crunch Wings</h5>
+                                            <span class="price-tag">550 RS</span>
+                                        </div>
+                                        <p class="card-text">Juicy chicken wings tossed in a tangy, spicy masala glaze. Crispy outside, tender inside — the perfect heat lovers’ treat.</p>
+                                       <button class="btn btn-warning mt-2 add-to-cart-btn">
+    Add to Cart
+</button>
+
+                                        <div class="dish-tags">
+                                            <span class="badge bg-success">Vegetarian</span>
+                                            <span class="badge bg-danger">Chef's Choice</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Appetizer Item 4 -->
+                    <div class="col-lg-6 animate-on-scroll">
+                        <div class="card menu-item-card">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://masalaandchai.com/wp-content/uploads/2021/10/Samosa-Chaat-with-Chai-500x500.jpg" class="img-fluid rounded-start h-100 object-cover" alt="Shrimp Cocktail">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between align-items-start">
+                                            <h5 class="card-title text-warning">Zesty Chaat Platter</h5>
+                                            <span class="price-tag">250 RS</span>
+                                        </div>
+                                        <p class="card-text">A colorful mix of papri, chickpeas, yogurt, and chutneys. Sweet, spicy, and tangy — a true desi street-style experience.</p>
+                                        <button class="btn btn-warning mt-2 add-to-cart-btn">
+    Add to Cart
+</button>
+
+                                        <div class="dish-tags">
+                                            <span class="badge bg-primary">spicy</span>
+                                            <span class="badge bg-info">special</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 animate-on-scroll">
+                        <div class="card menu-item-card">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nachos-cheese.jpg/960px-Nachos-cheese.jpg" class="img-fluid rounded-start h-100 object-cover" alt="Stuffed Mushrooms">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between align-items-start">
+                                            <h5 class="card-title text-warning">Spicy Loaded Nachos</h5>
+                                            <span class="price-tag">350 RS</span>
+                                        </div>
+                                        <p class="card-text">crispy nachos topped with melted cheese, jalapeños, salsa, and our special desi-spice twist. Perfect for sharing… or not!</p>
+                                        <button class="btn btn-warning mt-2 add-to-cart-btn">
+    Add to Cart
+</button>
+
+                                        <div class="dish-tags">
+                                            <span class="badge bg-success">Vegetarian</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                   
+                    <div class="col-lg-6 animate-on-scroll">
+                        <div class="card menu-item-card">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://zestfulkitchen.com/wp-content/uploads/2020/01/garlic-naan-cover_for-web.jpg" class="img-fluid rounded-start h-100 object-cover" alt="Wings">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between align-items-start">
+                                            <h5 class="card-title text-warning">Cheesy Garlic Naan Bites</h5>
+                                            <span class="price-tag">220 RS</span>
+                                        </div>
+                                        <p class="card-text">Soft mini naan pieces stuffed with melted cheese and brushed with garlic butter. Warm, aromatic, and the perfect starter to boost your appetite.</p>
+                                        <div class="dish-tags">
+                                            <span class="badge bg-warning text-dark">Popular</span>
+                                            <span class="badge bg-danger">butter</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<div id="cartSidebar">
+    <h3 class="cart-header">🛒 Your Cart</h3>
+    
+    <div id="cartItems"></div>
+
+    <div class="cart-total-box">
+        Total: <span id="cartTotal">0</span> RS
+    </div>
+
+    
+    <button class="checkout-btn" onclick="goToCheckout()">
+        Checkout
+    </button>
+</div>
+
+<script>
+    function goToCheckout() {
+        window.location.href = "checkout.html";  
+    }
+</script>
+
+
+
+      
+        <section class="py-5 bg-dark">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h3 class="text-warning mb-3">Explore More</h3>
+                    <p class="lead">Continue your culinary journey</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-md-3 mb-3">
+                        <a href="main-courses.html" class="btn btn-outline-warning w-100 py-3">
+                            <i class="fas fa-utensils me-2"></i>Main Courses
+                        </a>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <a href="desserts.html" class="btn btn-outline-warning w-100 py-3">
+                            <i class="fas fa-ice-cream me-2"></i>Desserts
+                        </a>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <a href="beverages.html" class="btn btn-outline-warning w-100 py-3">
+                            <i class="fas fa-wine-glass me-2"></i>Beverages
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+  
+    <footer class="bg-dark text-center py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                 <h5 class="text-warning mb-3">Contact Info</h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Restaurant Street, tipu sultan </p>
+                    <p><i class="fas fa-phone me-2"></i>021-3888765-9</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@  Zaika & Spice .com</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-warning mb-3">Opening Hours</h5>
+                    <p>Monday - Thursday: 11:00 AM - 10:00 PM</p>
+                    <p>Friday - Saturday: 11:00 AM - 11:00 PM</p>
+                    <p>Sunday: 12:00 PM - 9:00 PM</p>
+                </div>
+                <div class="col-md-4 mb-4">
+    <h5 class="text-warning mb-3">Follow Us</h5>
+   <div class="social-links">
+
+
+        
+        <a href="https://www.instagram.com/zaid_i8038?igsh=Mmc1ZTV1aTV1OXox" 
+           target="_blank" 
+           class="text-light me-3">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/zaid-irfan-76b76431b" 
+           target="_blank" 
+           class="text-light me-3">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+
+        
+        <a href="#" target="_blank" class="text-light">
+            <i class="fab fa-twitter"></i>
+        </a>
+
+    </div>
+            </div>
+            </div>
+            <hr class="my-4">
+            <p class="mb-0">&copy; 2025   Zaika & Spice . All rights reserved.</p>
+        </div>
+    </footer>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const order = JSON.parse(localStorage.getItem("currentOrder"));
+    if(!order) return;
+
+    const navbarUl = document.querySelector('.custom-navbar .navbar-nav');
+    if(!navbarUl) return;
+
+    if(document.getElementById('viewOrderBtn')) return;
+
+    const li = document.createElement('li');
+    li.className = 'nav-item';
+
+    const btn = document.createElement('button');
+    btn.id = 'viewOrderBtn';
+    
+    btn.className = 'btn btn-warning btn-sm ms-2';
+    btn.style.padding = '3px 8px'; 
+    btn.style.fontSize = '0.85rem';
+    btn.innerHTML = `🛒 View My Order (${order.items.length})`;
+
+    li.appendChild(btn);
+    navbarUl.appendChild(li);
+
+    btn.addEventListener('click', () => {
+        window.location.href = 'order.html';
+    });
+});
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+  
+    <script src="main.js"></script>
+</body>
+</html>
